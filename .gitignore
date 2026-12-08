@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Notes perso
+MEMO.md
+
+# Données (jamais sur GitHub)
+data/
+
+# Secrets
+.env
+
+# Instructions Claude Code
+CLAUDE.md

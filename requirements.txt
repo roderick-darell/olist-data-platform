@@ -1,0 +1,8 @@
+# Librairies Python du projet
+# Installer avec : python -m pip install -r requirements.txt
+# Ce fichier grandira à chaque phase.
+
+# Phase 1 : exploration
+pandas
+pyarrow
+jupyter
